@@ -1,0 +1,23 @@
+[
+  {
+    "round": 1,
+    "test_loss": 0.6895948052406311,
+    "test_accuracy": 0.6,
+    "avg_client_loss": 0.8149415969848632,
+    "max_epsilon": 1.37
+  },
+  {
+    "round": 2,
+    "test_loss": 0.6906168460845947,
+    "test_accuracy": 0.6,
+    "avg_client_loss": 0.8327809542417526,
+    "max_epsilon": 1.37
+  },
+  {
+    "round": 3,
+    "test_loss": 0.6893599033355713,
+    "test_accuracy": 0.6,
+    "avg_client_loss": 0.96722971200943,
+    "max_epsilon": 1.37
+  }
+]

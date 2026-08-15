@@ -1,0 +1,38 @@
+# Global Configuration for Federated RLHF Project
+
+system:
+  seed: 42
+  device: "auto" # "cuda", "cpu", or "auto"
+
+data:
+  dataset_name: "HuggingFaceH4/ultrafeedback_binarized"
+  num_clients: 5
+  partition_strategy: "iid" # "iid" or "non_iid"
+  test_split_ratio: 0.15
+  max_samples_per_client: 15  # Lightweight for rapid local CPU execution
+  max_test_samples: 10
+
+models:
+  base_model: "gpt2"
+  reward_model: "gpt2"
+  max_length: 64
+
+federated:
+  num_rounds: 3
+  local_epochs: 1
+  batch_size: 8
+  learning_rate: 5.0e-5
+
+privacy:
+  enabled: true
+  max_grad_norm: 1.0
+  noise_multiplier: 0.5
+  target_delta: 1.0e-5
+
+dpo:
+  beta: 0.1
+  epochs: 1
+  batch_size: 2
+  learning_rate: 1.0e-5
+
+output_dir: "./results"

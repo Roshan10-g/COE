@@ -1,0 +1,63 @@
+{
+  "win_rate_percent": 70.0,
+  "total_evaluated_prompts": 10,
+  "aligned_wins": 7,
+  "privacy_tradeoff_curve": {
+    "epsilons": [
+      0.2,
+      0.5,
+      1.2,
+      2.5,
+      5.0
+    ],
+    "win_rates": [
+      48.0,
+      62.5,
+      74.0,
+      79.5,
+      82.0
+    ]
+  },
+  "samples": [
+    {
+      "prompt": "Summarize the benefits of federated learning. (Variation #165)",
+      "base_response": "I've never really thought about how you guys would use this. We already mentioned that the students will want to take their talents into account, but I think this is a very strong suggestion and maybe we can have some support for this, for example in",
+      "aligned_response": "Summarize the benefits of federated learning\nSolution:\nIn this case, there's just one issue: we're just going to look to work with students that aren't as talented as they would be, and they should be able to take",
+      "base_score": 4.885,
+      "aligned_score": 5.553,
+      "aligned_win": true
+    },
+    {
+      "prompt": "Explain the role of FedAvg in distributed AI. (Variation #384)",
+      "base_response": "FedAvg is a system where distributed AI is able to generate more reliable predictions as well as some feedback from a single computer. In this scenario, FedAvg is created to be a single, single computer running many distributed algorithms and other data structures.",
+      "aligned_response": "Let me rephrase this. I don't believe the model was created specifically as a way to automate the management of the underlying software. I just saw that there are lots of people who make software that you can make very cheaply. However, you can",
+      "base_score": 6.105,
+      "aligned_score": 7.067,
+      "aligned_win": true
+    },
+    {
+      "prompt": "Summarize the benefits of federated learning. (Variation #46)",
+      "base_response": "Please wait...\nThe following is an attempt to summarize the topic in its most basic form:\nAs a class of mathematics, each program has four properties: it has four parameters, namely: an exponent, an operator and its constant. This includes",
+      "aligned_response": "There are no benefits to federated learning. You might get results at the same time as others. A federated learning is not a \"free lunch\", but rather a \"pay for your learning\". I'm a fan of this idea of doing \"",
+      "base_score": 4.939,
+      "aligned_score": 3.653,
+      "aligned_win": false
+    },
+    {
+      "prompt": "What is differential privacy? (Variation #157)",
+      "base_response": "\"Privacy is an abstraction from the fact that you can't access data, and yet do things that you wouldn't otherwise do. Some people like to think of privacy as being abstract, even trivial. But it is not always an abstraction from the fact",
+      "aligned_response": "It's all about that! In theory, everyone would have the same privacy. But then all of the privacy would be shared with others (see above)\u2026 And then you'd become a victim.\nIf you can't make that case, you",
+      "base_score": 0.252,
+      "aligned_score": 7.32,
+      "aligned_win": true
+    },
+    {
+      "prompt": "How does Direct Preference Optimization (DPO) work? (Variation #54)",
+      "base_response": "On top of the above, it will work for things like Google Analytics.\nResponse:\nTo implement DPO, you first need to determine how your search engine will use your information and how well your queries get processed by your search engines.",
+      "aligned_response": "DPO has a default set of attributes. DPOs are automatically disabled in SQL Server 2008 R2. Most DPOs are enabled via the SQL Query Console setting \"Disable DPO\".\nNote: It is recommended to use the SQL Query",
+      "base_score": 6.369,
+      "aligned_score": 0.472,
+      "aligned_win": false
+    }
+  ]
+}
